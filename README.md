@@ -1,11 +1,11 @@
-# Vibe Coding M�rn�kk�nt
+# Vibe Coding Mérnökként
 
-Ez a repository a BME Vibe Coding M�rn�kk�nt tant�rgy nyilv�nos repositoryja.
+Ez a repository a BME Vibe Coding Mérnökként tantárgy nyilvános repositoryja.
 
 ## Weboldal
 
-A `webpage/` könyvtár egy statikus (HTML + vanilla JS + CSS) GitHub Pages oldal.
-Helyi futtatás: `python -m http.server -d webpage 8000` → http://localhost:8000
+A `docs/` könyvtár egy statikus (HTML + vanilla JS + CSS) GitHub Pages oldal.
+Helyi futtatás: `python -m http.server -d docs 8000` → http://localhost:8000
 
-GitHub Pages: a `webpage/` mappából egy GitHub Actions workflow publikál (`.github/workflows/pages.yml`),
-a repó Settings → Pages → Source = **GitHub Actions** beállítás után.
+GitHub Pages: a `master` ág `docs/` mappájából szolgálja ki az oldalt közvetlenül,
+a repó Settings → Pages → Source = **Deploy from a branch** (`master`, `/docs`) beállítással.
