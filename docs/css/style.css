@@ -23,8 +23,6 @@ body {
 .logo-placeholder {
   width: min(40vw, 240px);
   aspect-ratio: 1;
-  border: 3px dashed var(--accent);
-  border-radius: 50%;
   display: grid;
   place-items: center;
   font-size: clamp(1rem, 4vw, 1.75rem);
