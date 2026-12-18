@@ -12,19 +12,19 @@
 window.PROJECTS = [
   {
     title: 'Demó projekt 1',
-    description: 'Helyőrző projekt. Ide kerül majd az első demó alkalmazás rövid leírása.',
+    description: 'Majd ez még az órán el kell, hogy készüljön...',
     image: 'assets/projects/demo1.svg',
     url: './'
   },
   {
     title: 'Demó projekt 2',
-    description: 'Helyőrző projekt. Ide kerül majd a második demó alkalmazás rövid leírása.',
+    description: 'Ez is sorra kerül hamarosan...',
     image: 'assets/projects/demo2.svg',
     url: './'
   },
   {
     title: 'Demó projekt 3',
-    description: 'Helyőrző projekt. Ide kerül majd a harmadik demó alkalmazás rövid leírása.',
+    description: 'És ez is...',
     image: 'assets/projects/demo3.svg',
     url: './'
   }
