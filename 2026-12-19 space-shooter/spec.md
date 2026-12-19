@@ -50,7 +50,7 @@ A cute mobile game built live during an intro Vibe Coding lecture, deployed to G
 
 ## HUD
 
-- Score (top left), lives (top right), ammo bar (near the ship or bottom of the HUD).
+- Score (top left), lives (top right), ammo bar (top center, below the score/lives row, so the finger never covers it).
 
 ## Explicitly out of scope
 
