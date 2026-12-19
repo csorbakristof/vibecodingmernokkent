@@ -11,10 +11,10 @@
  */
 window.PROJECTS = [
   {
-    title: 'Demó projekt 1',
-    description: 'Majd ez még az órán el kell, hogy készüljön...',
-    image: 'assets/projects/demo1.svg',
-    url: './'
+    title: 'Demo 1 – Space Shooter',
+    description: 'Mobilos űrhajós lövöldözős játék: húzd az ujjad a mozgáshoz, told felfelé a lövéshez.',
+    image: 'assets/projects/space-shooter.jpg',
+    url: '2026-12-19%20space-shooter/'
   },
   {
     title: 'Demó projekt 2',
