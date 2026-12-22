@@ -91,11 +91,27 @@ body {
 .project-body p { color: var(--muted); font-size: 0.95rem; }
 
 .footer {
-  text-align: center;
-  padding: 1.5rem;
-  color: var(--muted);
+  padding: 2rem 1.25rem 1.5rem;
+  background: var(--fg);
+  color: #e2e8f0;
   font-size: 0.85rem;
 }
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-logo { width: 116px; height: auto; }
+.footer-info { min-width: 0; overflow-wrap: anywhere; }
+.footer-info a { color: #a5e5f2; }
+.footer-info a:hover { color: #fff; }
+.footer-credit { margin-top: 1.5rem; text-align: center; color: #cbd5e1; }
 
 @keyframes fade-in {
   from { opacity: 0; transform: translateY(12px); }
